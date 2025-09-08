@@ -2,3 +2,4 @@
 ## Technologies and Tools                                                       - Python                                                                       - R                                                                            - Excel                                                                        - Currently learning to use GitHub as a tool                                   - Interested in learning new coding langages and cleaning data
 ## Im Currently working on learning to program and develop software, along with developing and promoting products.
 ## Email - Alywesty05@gmail.com
+## I have 4 dogs all labrodor retreivers so, in my free time I love working with animals! 
